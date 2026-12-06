@@ -1,4 +1,4 @@
-[{
+{
  "mass": 210000,
  "tensorFactor": 0.005,
  "dragFactor": 20,
@@ -52,7 +52,7 @@
  "name": "root",
  "type": "root",
  "position": [0, 0, 0],
- "model": "geofs c-5.glb",
+ "model": "https://raw.githubusercontent.com/piggyrockstarYT/GeoFS-c-5B-galaxy/main/geofs%20c-5.glb"
  },
 
 {
@@ -1146,4 +1146,4 @@
     "cockpitModel": true,
 
     "shadowBox": [45, 44]
-}]
+}
