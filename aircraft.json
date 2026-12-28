@@ -11,7 +11,7 @@
 
  "zeroThrustAltitude": 50000,
  "minRPM": 1001,
- "maxRPM": 10000,
+ "maxRPM": 10100,
  "driveRatio": 0.25,
  "engineInertia": 1,
  "startupTime": 17,
